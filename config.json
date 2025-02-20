@@ -1,0 +1,47 @@
+{
+    "external_services": {
+        "instagram": {
+            "api_endpoint": "<API_ENDPOINT_HERE>",
+            "api_key": "<API_KEY_HERE>"
+        },
+        "tiktok": {
+            "api_endpoint": "<API_ENDPOINT_HERE>",
+            "api_key": "<API_KEY_HERE>"
+        },
+        "youtube": {
+            "api_endpoint": "<API_ENDPOINT_HERE>",
+            "api_key": "<API_KEY_HERE>"
+        }
+        
+    },
+
+    "ai": {
+        "model_name": "llama3",
+        "prefix_prompt": ""
+    },
+    
+    "files": {
+        "preset_file": "presets.json",
+        "text_font": "HappyAutumn.otf"
+    },
+
+    "folders": {
+        "generated_audio": "/generated_audios/",
+        "generated_video": "/generated_videos/",
+        "background_video": "/backgrounds_videos/"
+    },
+
+    "audio_settings": {
+        
+    },
+
+    "video_settings": {
+        "ratio": "9:16",
+        "resolution": "720x1280",
+        "duration": 0
+
+        
+    }
+
+    
+}
